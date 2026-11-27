@@ -1,0 +1,18 @@
+{
+  "id": "./",
+  "name": "THE MOUTH OF JUDGMENT ― 審判の口",
+  "short_name": "審判の口",
+  "lang": "ja",
+  "start_url": "./",
+  "scope": "./",
+  "display": "standalone",
+  "background_color": "#080809",
+  "theme_color": "#080809",
+  "icons": [
+    {
+      "src": "./judgment-icon.png",
+      "sizes": "180x180",
+      "type": "image/png"
+    }
+  ]
+}
